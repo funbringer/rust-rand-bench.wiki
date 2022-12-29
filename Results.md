@@ -1,4 +1,4 @@
-```shell
+```
 $ cargo bench -- 
    Compiling rand_bench v0.1.0 (/tmp/rand_bench)
     Finished bench [optimized] target(s) in 27.79s
